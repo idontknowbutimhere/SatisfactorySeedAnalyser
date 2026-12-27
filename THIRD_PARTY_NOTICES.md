@@ -9,7 +9,11 @@ rockfactory/satisfactory-logistics — https://github.com/rockfactory/satisfacto
 File: src/recipes/WorldResourceNodes.json
 MIT License, Copyright (c) 2024 Leonardo Ascione. The 459 standard resource-node entries are derived from this dataset.
 
-MIT License
+## Terrain map
+FICSIT Atlas — https://ficsit-atlas.com/
+The terrain underlay is loaded from FICSIT Atlas's public map render. FICSIT Atlas requests attribution when its map images are reused. Satisfactory and related game assets remain the intellectual property of Coffee Stain Studios.
+
+## MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
