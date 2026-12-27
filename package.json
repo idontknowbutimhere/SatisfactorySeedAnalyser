@@ -1,1 +1,1 @@
-{"name":"satisfactory-seed-analyser","private":true,"type":"module","scripts":{"test":"node --test"}}
+{"name":"satisfactory-seed-analyser","private":true,"type":"module","scripts":{"test":"node --check app.mjs && node --check engine.mjs && node --test"}}
